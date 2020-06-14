@@ -1,3 +1,13 @@
 Welcome to the TM-MISP wiki!
 
 TM-MISP project was created to joint Trend Micro CTD with MISP platform which will serve as bridge to synchronize IOC object from MISP to Trend Micro Apex Central (i.e. SHA-1 hash) and Deep Security/Cloud One Workload Security (i.e. SHA256)
+
+## Pre-requisite
+- Testing with MISP v.24.126@150b66d VMDK edition
+- Download MISP VMDK (or other format) from https://www.circl.lu/misp-images/latest/
+  i.e. Download file MISP_vX.X@YYYYY-VMware.zip
+- Extract zip file and run VMware workstation, boot up waiting IP address (DHCP) i.e. **192.168.0.100**
+- SSH to MISP using user/pass = **misp/Password1234**
+- Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
+- Login with **admin@admin.test/admin**
+- Change password
