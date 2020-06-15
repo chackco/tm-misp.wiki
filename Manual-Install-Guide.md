@@ -31,6 +31,11 @@ python3 last.py -l 1h
 ```
 - See if no error except unverified HTTPS request.... 
 - Upload file **tm-api.py** to path **/var/www/MISP/PyMISP/examples**
+
+#### Create Apex Central API Key
+> :warning: **NOTE**: 
+>if you do not have Apex Central, please skip this
+
 - Open Apex central console main menu > [**Administration**] > [**Settings**] > [**Automation API Access Settings**]
 - Click "**+Add**"
 
@@ -41,6 +46,11 @@ Figure 3: Create new Apex Central API Key
 
 - Type Application name i.e. **TM-MISP** and Click "**Save**"
 - Copy (**Application ID**) and (**API key**) to notepad 
+
+#### Create Deep Security API Key
+> :warning: **NOTE**: 
+>if you do not have Deep Security, please skip this
+
 - Open Deep Security Manager console main menu > [**Administration**] > [**User Management**] > [**API keys**] 
 - Click "**New...**"
 
@@ -53,6 +63,9 @@ Figure 4: Create new Deep Security/Workload Security API Key
 - Select Role: **Full Access** (or role that have application control rulesets = Full)
 - Click "**Next >**"
 - Copy key in text box to notepad and click "**Close**"
+
+#### Edit tm-api.py config file
+
 ```bash
 sudo chown www-data:www-data tm-api.py
 sudo vi tm-api.py
@@ -84,6 +97,9 @@ ds_api_key = '5A0EED36-1BC8-0000-1111-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2
 ```bash
 python3 tm-api.py
 ```
+
+#### Last step setup
+
 - If no error, please create tm-api.sh and set crontab every 1 hour
 ```bash
 echo '#!/bin/bash' > /home/misp/tm-api.sh
