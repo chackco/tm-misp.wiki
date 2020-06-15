@@ -115,3 +115,7 @@ crontab -e
 ```
 - press **[ESC]** in keyboard and type **:wq** to save file
 - done!
+
+## Test run
+
+https://github.com/chackco/tm-misp/wiki/Post-Setup
