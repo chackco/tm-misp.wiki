@@ -1,3 +1,4 @@
+## Start Installation Step
 - Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
 - Login with **admin@admin.test/[ YOUR_PASSWORD ]**
 - Click main menu [**Event Actions**]>[**Automation**]> save text after "Your current key is" i.e. **AAAAA**
@@ -32,7 +33,7 @@ python3 last.py -l 1h
 - See if no error except unverified HTTPS request.... 
 - Upload file **tm-api.py** to path **/var/www/MISP/PyMISP/examples**
 
-#### Create Apex Central API Key
+## Create Apex Central API Key
 > :warning: **NOTE**: 
 >if you do not have Apex Central, please skip this
 
@@ -47,7 +48,7 @@ Figure 3: Create new Apex Central API Key
 - Type Application name i.e. **TM-MISP** and Click "**Save**"
 - Copy (**Application ID**) and (**API key**) to notepad 
 
-#### Create Deep Security API Key
+## Create Deep Security API Key
 > :warning: **NOTE**: 
 >if you do not have Deep Security, please skip this
 
@@ -64,7 +65,7 @@ Figure 4: Create new Deep Security/Workload Security API Key
 - Click "**Next >**"
 - Copy key in text box to notepad and click "**Close**"
 
-#### Edit tm-api.py config file
+## Edit tm-api.py config file
 
 ```bash
 sudo chown www-data:www-data tm-api.py
@@ -98,7 +99,7 @@ ds_api_key = '5A0EED36-1BC8-0000-1111-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2
 python3 tm-api.py
 ```
 
-#### Last step setup
+## Last Installation Step
 
 - If no error, please create tm-api.sh and set crontab every 1 hour
 ```bash
