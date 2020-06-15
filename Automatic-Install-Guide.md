@@ -96,3 +96,7 @@ ds_api_key = '5A0EED36-1BC8-2FA1-2D36-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2
 python3 tm-api.py
 ```
 - done!
+
+## Test run
+
+https://github.com/chackco/tm-misp/wiki/Post-Setup
