@@ -1,4 +1,4 @@
-## Start Install Step
+## Start Installation Step
 - Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
 - Login with **admin@admin.test/[ YOUR_PASSWORD ]**
 - Click main menu [**Event Actions**]>[**Automation**]> save text after "Your current key is" i.e. **AAAAA**
@@ -89,7 +89,7 @@ ds_api_key = '5A0EED36-1BC8-2FA1-2D36-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2
 ```
 - press **[ESC]** in keyboard and type **:wq** to save file
 
-## Last Install Step
+## Last Installation Step
 
 - Run command at shell >>
 ```bash
