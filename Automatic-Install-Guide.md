@@ -1,3 +1,4 @@
+## Start Install Step
 - Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
 - Login with **admin@admin.test/[ YOUR_PASSWORD ]**
 - Click main menu [**Event Actions**]>[**Automation**]> save text after "Your current key is" i.e. **AAAAA**
@@ -25,6 +26,11 @@ misp_verifycert = false
 python3 last.py -l 1h
 ```
 - See if no error except unverified HTTPS request.... 
+
+## Create Apex Central API Key
+> :warning: **NOTE**: 
+>if you do not have Apex Central, please skip this
+
 - Open Apex central console main menu > [**Administration**] > [**Settings**] > [**Automation API Access Settings**]
 - Click "**+Add**"
 
@@ -35,6 +41,11 @@ Figure 3: Create new Apex Central API Key
 
 - Type Application name i.e. **TM-MISP** and Click "**Save**"
 - Copy (**Application ID**) and (**API key**) to notepad 
+
+## Create Deep Security API Key
+> :warning: **NOTE**: 
+>if you do not have Deep Security, please skip this
+
 - Open Deep Security Manager console main menu > [**Administration**] > [**User Management**] > [**API keys**] 
 - Click "**New...**"
 
@@ -48,6 +59,7 @@ Figure 4: Create new Deep Security/Workload Security API Key
 - Click "**Next >**"
 - Copy key in text box to notepad and click "**Close**"
 
+## Edit tm-api.py Config file
 
 ```bash
 sudo vi tm-api.py
@@ -76,6 +88,9 @@ ds_url_base = 'https://192.168.0.102:4119'
 ds_api_key = '5A0EED36-1BC8-2FA1-2D36-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2E074ABA:fLStNjL5y7roKHlLH7STKz8GFLCgKhAygLyZJ3UopKo='
 ```
 - press **[ESC]** in keyboard and type **:wq** to save file
+
+## Last Install Step
+
 - Run command at shell >>
 ```bash
 python3 tm-api.py
