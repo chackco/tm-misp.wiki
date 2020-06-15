@@ -7,7 +7,7 @@ TM-MISP project was created to joint Trend Micro CTD with MISP platform which wi
 - Download MISP VMDK (or other format) from https://www.circl.lu/misp-images/latest/
   i.e. Download file MISP_vX.X@YYYYY-VMware.zip
 - Extract zip file and run VMware workstation, boot up waiting IP address (DHCP) i.e. **192.168.0.100**
-- SSH to MISP using user/pass = **misp/Password1234**
-- Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
+- Test log in using SSH to MISP using user/pass = **misp/Password1234**
+- Test Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
 - Login with **admin@admin.test/admin**
 - Change password
