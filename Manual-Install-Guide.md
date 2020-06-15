@@ -1,4 +1,8 @@
-- Login to Run command at shell >> 
+- Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
+- Login with **admin@admin.test/[ YOUR_PASSWORD ]**
+- Click main menu [**Event Actions**]>[**Automation**]> save text after "Your current key is" i.e. **AAAAA**
+- Login to MISP using SSH access with **misp/Password1234**
+- Run command at shell >> 
 ```bash
 sudo pip3 install pymisp
 sudo pip3 install jwt
