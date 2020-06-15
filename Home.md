@@ -11,3 +11,11 @@ TM-MISP project was created to joint Trend Micro CTD with MISP platform which wi
 - Test Open browser to https://IP_of_MISP  i.e. https://192.168.0.100
 - Login with **admin@admin.test/admin**
 - Change password
+
+## Next-Step
+Choose between 
+**Automatic Install** or 
+**Manual Install** on Right hand side menu
+
+## Post-Install Step
+Test your setup
