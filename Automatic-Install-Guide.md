@@ -59,10 +59,10 @@ Figure 4: Create new Deep Security/Workload Security API Key
 - Click "**Next >**"
 - Copy key in text box to notepad and click "**Close**"
 
-## Edit tm-api.py Config file
+## Edit tmconfig.py Config file
 
 ```bash
-sudo vi tm-api.py
+sudo vi tmconfig.py
 ```
 
 - press **[i]** in keyboard to start edit file
