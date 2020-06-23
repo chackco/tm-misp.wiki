@@ -28,4 +28,5 @@
 - See tab "**User-Defined Suspicious Object**"
 - You should see line that has source from TM-MISP
 - You can change action and expire date in Apex Central sub menu
+- Check result from https://MISP_IP/tm-misp.php
 - done!
