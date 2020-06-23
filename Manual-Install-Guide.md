@@ -31,7 +31,8 @@ misp_verifycert = false
 python3 last.py -l 1h
 ```
 - See if no error except unverified HTTPS request.... 
-- Upload file **tm-api.py** to path **/var/www/MISP/PyMISP/examples**
+- Upload file **tm-api.py**,**list_apex_so.py**,**list_ds_so.py**,**tmconfig.py** to path **/var/www/MISP/PyMISP/examples**
+- Upload file **main.css**,**OpenSans-Regular.tff**,**tm-misp.php** to path **/var/www/MISP/app/webroot**
 
 ## Create Apex Central API Key
 > :warning: **NOTE**: 
@@ -65,11 +66,11 @@ Figure 4: Create new Deep Security/Workload Security API Key
 - Click "**Next >**"
 - Copy key in text box to notepad and click "**Close**"
 
-## Edit tm-api.py config file
+## Edit tmconfig.py config file
 
 ```bash
 sudo chown www-data:www-data tm-api.py
-sudo vi tm-api.py
+sudo vi tmconfig.py
 ```
 
 - press **[i]** to start edit file
@@ -103,11 +104,15 @@ python3 tm-api.py
 
 - If no error, please create tm-api.sh and set crontab every 1 hour
 ```bash
+touch /var/www/MISP/PyMISP/examples/list_apex_so.txt
+touch /var/www/MISP/PyMISP/examples/list_ds_so.txt
 echo '#!/bin/bash' > /home/misp/tm-api.sh
 echo 'cd /var/www/MISP/PyMISP/examples' >> /home/misp/tm-api.sh
 echo 'python3 tm-api.py' >> /home/misp/tm-api.sh
+echo 'python3 list_apex_so.py > /var/www/MISP/PyMISP/examples/list_apex_so.txt'  >> /home/misp/tm-api.sh
+echo 'python3 list_ds_so.py > /var/www/MISP/PyMISP/examples/list_ds_so.txt'  >> /home/misp/tm-api.sh
 chmod +x /home/misp/tm-api.sh
-crontab -e
+sudo crontab -e
 ```
 - press **[i]** in keyboard to start edit file
 ```bash
