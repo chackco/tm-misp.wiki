@@ -11,6 +11,7 @@ sudo pip3 install PyJWT
 cd /var/www/MISP/PyMISP/examples
 cp keys.py.sample keys.py
 sudo chown www-data:www-data keys.py
+sudo chown www-data:www-data tm-api.py
 sudo vi keys.py
 ```
 
@@ -91,7 +92,6 @@ $vt_api_key="00000";
 ## Edit tmconfig.py config file
 
 ```bash
-sudo chown www-data:www-data tm-api.py
 sudo vi tmconfig.py
 ```
 
