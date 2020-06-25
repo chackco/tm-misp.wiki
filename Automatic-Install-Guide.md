@@ -59,6 +59,27 @@ Figure 4: Create new Deep Security/Workload Security API Key
 - Click "**Next >**"
 - Copy key in text box to notepad and click "**Close**"
 
+## Edit tmconfig.php Config file
+- Open browser to https://www.virustotal.com/gui/join-us
+- Register account 
+- Log in to account and click your profile in top right corner
+- Click API key
+- Copy your API key 
+
+```bash
+sudo vi tmconfig.php
+```
+
+- press **[i]** in keyboard to start edit file
+- change vt_api_key to your virus total key
+- Sample >>
+
+```bash
+$vt_api_key="00000";
+```
+ 
+- press **[ESC]** in keyboard and type **:wq** to save file
+
 ## Edit tmconfig.py Config file
 
 ```bash
