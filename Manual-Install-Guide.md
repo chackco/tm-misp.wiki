@@ -11,7 +11,24 @@ sudo pip3 install PyJWT
 cd /var/www/MISP/PyMISP/examples
 cp keys.py.sample keys.py
 sudo chown www-data:www-data keys.py
-sudo chown www-data:www-data tm-api.py
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/tm-api.py --output /var/www/MISP/PyMISP/examples/tm-api.py
+chown www-data:www-data tm-api.py
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/tmconfig.py --output /var/www/MISP/PyMISP/examples/tmconfig.py
+chown www-data:www-data tmconfig.py
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/list_apex_so.py --output /var/www/MISP/PyMISP/examples/list_apex_so.py
+chown www-data:www-data list_apex_so.py
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/list_ds_so.py --output /var/www/MISP/PyMISP/examples/list_ds_so.py
+chown www-data:www-data list_ds_so.py
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/tm-misp.php --output /var/www/MISP/app/webroot/tm-misp.php
+chown www-data:www-data /var/www/MISP/app/webroot/tm-misp.php
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/main.css --output /var/www/MISP/app/webroot/main.css
+chown www-data:www-data /var/www/MISP/app/webroot/main.css
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/OpenSans-Regular.ttf --output /var/www/MISP/app/webroot/OpenSans-Regular.ttf
+chown www-data:www-data /var/www/MISP/app/webroot/OpenSans-Regular.ttf
+curl https://raw.githubusercontent.com/chackco/tm-misp/master/tmconfig.php --output /var/www/MISP/app/webroot/tmconfig.php
+chown www-data:www-data /var/www/MISP/app/webroot/tmconfig.php
+touch /var/www/MISP/PyMISP/examples/list_apex_so.txt
+touch /var/www/MISP/PyMISP/examples/list_ds_so.txt
 sudo vi keys.py
 ```
 
@@ -126,8 +143,7 @@ python3 tm-api.py
 
 - If no error, please create tm-api.sh and set crontab every 1 hour
 ```bash
-touch /var/www/MISP/PyMISP/examples/list_apex_so.txt
-touch /var/www/MISP/PyMISP/examples/list_ds_so.txt
+
 echo '#!/bin/bash' > /home/misp/tm-api.sh
 echo 'cd /var/www/MISP/PyMISP/examples' >> /home/misp/tm-api.sh
 echo 'python3 tm-api.py' >> /home/misp/tm-api.sh
