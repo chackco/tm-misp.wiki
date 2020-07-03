@@ -15,5 +15,5 @@ TM-MISP project was created to joint Trend Micro CTD with MISP platform which wi
 ## Next-Step
 Choose between 
 **[Automatic Install](https://github.com/chackco/tm-misp/wiki/Automatic-Install-Guide)** or 
-**[Manual Install](https://github.com/chackco/tm-misp/wiki/Manual-Install-Guide)** on Right hand side menu
+**[Automatic Update](https://github.com/chackco/tm-misp/wiki/Automatic-Update-Guide)** on Right hand side menu
 
