@@ -3,3 +3,4 @@
 - v0.3alpha: [18 June 2020] add webui for examine result and can check IOC with virus total website
 (Call from: https://MISP_IP/tm-misp.php) 
 - v0.4alpha: [26 June 2020] fix some issue, add URL + IP + Domain SO supported and add update.sh for update new version
+- v0.5alpha: [3 July 2020] add manual mode IOC submission to Apex, DS, add display file modified date to UI
