@@ -118,7 +118,7 @@ ds_api_key = '5A0EED36-1BC8-2FA1-2D36-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2
 
 - Run command at shell >>
 ```bash
-python3 tm-api.py
+sudo python3 tm-api.py
 ```
 - done!
 
