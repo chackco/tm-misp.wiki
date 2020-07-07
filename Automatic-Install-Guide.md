@@ -88,6 +88,8 @@ sudo vi tmconfig.py
 
 - press **[i]** in keyboard to start edit file
 
+- change: insert_mode = '**manual**' # you can change mode manual or auto
+
 > :warning: **NOTE**: 
 >if you do not have apex central please let use_url_base as ''
 - change: use_url_base = **'https://Apex_central_ip'**
@@ -101,6 +103,8 @@ sudo vi tmconfig.py
 - Sample >>
 
 ```bash
+
+insert_mode = 'manual'
 use_url_base = 'https://192.168.0.101'
 use_application_id = '7BB7B7E5-47BA-4073-B9AE-7AA7E00041D6'
 use_api_key = '6549019E-FBF2-428B-ABA6-3E423AD111C5'
