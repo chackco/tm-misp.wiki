@@ -21,7 +21,7 @@
 - Run test to see result
 
 ```bash
-/home/misp/tm-api.sh
+sudo /home/misp/tm-api.sh
 ```
 
 - verify in Apex Central web console main menu > [**Threat Intel**] > [**Custom Intelligence**]
