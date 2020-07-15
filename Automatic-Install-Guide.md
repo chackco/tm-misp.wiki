@@ -72,10 +72,12 @@ sudo vi tmconfig.php
 
 - press **[i]** in keyboard to start edit file
 - change vt_api_key to your virus total key
+- change ddd_url to your ddd web service share url
 - Sample >>
 
 ```bash
 $vt_api_key="00000";
+$ddd_url = "https://8.8.8.8/blu/urlshare.txt";
 ```
  
 - press **[ESC]** in keyboard and type **:wq** to save file
