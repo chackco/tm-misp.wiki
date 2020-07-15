@@ -6,7 +6,7 @@ curl -L https://raw.githubusercontent.com/chackco/tm-misp/master/update.sh | sud
 
 - Make sure you add new option in /var/www/MISP/PyMISP/examples/tmconfig.py
 ```bash
-**insert_mode = 'manual'**
+** insert_mode = 'manual' **
 use_url_base = 'https://192.168.0.101'
 use_application_id = '7BB7B7E5-47BA-4073-B9AE-7AA7E00041D6'
 use_api_key = '6549019E-FBF2-428B-ABA6-3E423AD111C5'
@@ -19,5 +19,5 @@ ds_api_key = '5A0EED36-1BC8-2FA1-2D36-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2
 - Make sure you add new option in /var/www/MISP/app/webroot/tmconfig.php
 ```bash
 $vt_api_key="00000";
-**$ddd_url = "https://8.8.8.8/blu/urlshare.txt";**
+** $ddd_url = "https://8.8.8.8/blu/urlshare.txt"; **
 ```
