@@ -4,10 +4,10 @@
 curl -L https://raw.githubusercontent.com/chackco/tm-misp/master/update.sh | sudo bash -s
 ```
 
-- **If you use proxy** , change to your proxy ip and port and Run this command to update TM-MISP to latest version
+- **If you use proxy** , change to your proxy ip and port and Run this command to update TM-MISP to latest version, in example we use 10.1.1.1:8080 as sample proxy
 
 ```bash
-curl -x 10.1.1.1:8080 -k -L https://raw.githubusercontent.com/chackco/tm-misp/master/update.sh | sudo bash -s 10.1.1.1:8080
+curl -k -x 10.1.1.1:8080 -L https://raw.githubusercontent.com/chackco/tm-misp/master/update.sh | sudo bash -s 10.1.1.1:8080
 ```
 
 
