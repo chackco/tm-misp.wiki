@@ -32,6 +32,11 @@ class CONFIG:
 	ds_url_base = 'https://8.8.8.8:4119'
 	ds_api_key = '2C0BF435-0000-1111-983B-4C2311F82DF3:nEaGaILarcAZLOrhMKkrX7SbfOuqtRkSIHC9wYlkY+I='
 ```
+- Add custom tag in MISP, if you need to use insert_only_tm mode
+<p align="center">
+<img width="561" alt="Add custom TAG in MISP" src="https://github.com/chackco/tm-misp/raw/master/images/misp_add_custom_tag.png"><br>
+Figure 1: Add custom TAG in MISP
+</p>
 
 
 - Make sure you add new option in /var/www/MISP/app/webroot/tmconfig.php
