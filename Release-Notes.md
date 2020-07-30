@@ -4,3 +4,5 @@
 (Call from: https://MISP_IP/tm-misp.php) 
 - v0.4alpha: [26 June 2020] fix some issue, add URL + IP + Domain SO supported and add update.sh for update new version
 - v0.5alpha: [3 July 2020] add manual mode IOC submission to Apex, DS, add display file modified date to UI
+- v0.6alpha: [15 July 2020] add Trend Micro DDD IOC list checking
+- v0.7alpha: [30 July 2020] add filter to insert only MISP tag name TM-MISP, allow to submit all item with TM-MISP to Apex Central, DSM
