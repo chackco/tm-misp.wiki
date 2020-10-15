@@ -85,12 +85,13 @@ $ddd_url = "https://8.8.8.8/blu/urlshare.txt";
 ## Edit tmconfig.py Config file
 
 ```bash
-sudo vi tmconfig.py
+sudo vi /var/www/MISP/app/webroot/tmconfig.py
 ```
 
 - press **[i]** in keyboard to start edit file
 
 - change: insert_mode = '**manual**' # you can change mode manual or auto
+- change: insert_only_tm = '**true**' # set to 'true' if you need to filter only event that have tag 'TM-MISP' 
 
 > :warning: **NOTE**: 
 >if you do not have apex central please let use_url_base as ''
