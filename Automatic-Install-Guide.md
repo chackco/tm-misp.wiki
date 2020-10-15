@@ -113,6 +113,8 @@ use_api_key = '6549019E-FBF2-428B-ABA6-3E423AD111C5'
 
 ds_url_base = 'https://192.168.0.102:4119'
 ds_api_key = '5A0EED36-1BC8-2FA1-2D36-40999DC59F02:F2488EFD-2671-0CC7-90F6-500D2E074ABA:fLStNjL5y7roKHlLH7STKz8GFLCgKhAygLyZJ3UopKo='
+
+insert_only_tm = "true" 
 ```
 - press **[ESC]** in keyboard and type **:wq** to save file
 
