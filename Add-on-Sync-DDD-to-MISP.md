@@ -1,3 +1,5 @@
+*** please install TM-MISP first before add the add-on
+
 - Download tm-to-misp.py from source
 
 ```bash
