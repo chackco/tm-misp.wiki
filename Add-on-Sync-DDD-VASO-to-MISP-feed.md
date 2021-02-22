@@ -18,7 +18,26 @@ sudo vi /var/www/MISP/PyMISP/examples/tmconfig.py
 ```
 - save tmconfig.py, press "ESC" and type :wq to save
 
-## test run 
+## Disable MISP SSL connection checking
+- If you host feed file in MISP host as default config, you will need to disable SSL connection checking 
+
+```bash
+sudo vi /var/www/MISP/app/Lib/cakephp/lib/Cake/Network/Http/HttpSocket.php
+```
+
+- find and edit 'true' to 'false' in this line
+```bash
+ 'ssl_verify_peer' => false 
+```
+- save file by press "ESC" and type :wq to save file
+- Then, restart apache2
+```bash
+sudo service apache2 restart
+```  
+
+## Test run
+
+- It should have no error, other than cert error 
 
 ```bash
 sudo python3 /var/www/MISP/PyMISP/examples/tm-to-misp.py
