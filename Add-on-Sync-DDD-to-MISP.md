@@ -1,7 +1,7 @@
 - Download tm-to-misp.py from source
 
 ```bash
-sudo curl https://raw.githubusercontent.com/chackco/tm-misp/master/tm-to-misp.py --output /var/www/MISP/PyMISP/examples/tm-tomisp.py
+sudo curl https://raw.githubusercontent.com/chackco/tm-misp/master/tm-to-misp.py --output /var/www/MISP/PyMISP/examples/tm-to-misp.py
 ```
 
 - Edit tmconfig.py to revise Deep Discovery Director URL
