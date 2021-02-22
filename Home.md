@@ -13,7 +13,11 @@ TM-MISP project was created to joint Trend Micro CTD with MISP platform which wi
 - Change password
 
 ## Next-Step
-Choose between 
-**[Automatic Install](https://github.com/chackco/tm-misp/wiki/Automatic-Install-Guide)** or 
-**[Automatic Update](https://github.com/chackco/tm-misp/wiki/Automatic-Update-Guide)** on Right hand side menu
+- MISP IOC Sync to Trend Micro Product, 
+See  
+**[Automatic Install](https://github.com/chackco/tm-misp/wiki/1.-Automatic-Install-Guide)** or 
+**[Automatic Update](https://github.com/chackco/tm-misp/wiki/2.-Automatic-Update-Guide)** on Right hand side menu
 
+- Trend Micro Virtual Analyzer Suspicious Object (IOC) Sync to MISP,
+See 
+**[Add on Sync DDD VASO to MISP feed](https://github.com/chackco/tm-misp/wiki/3.-Add-on-Sync-DDD-VASO-to-MISP-feed)** on Right hand side menu
